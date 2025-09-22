@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .glass-card {
+    @apply bg-glass backdrop-blur-sm;
+  }
+  
+  .glass-button {
+    @apply bg-glass backdrop-blur-sm hover:bg-glass-dark;
+  }
+  
+  .highlight {
+    @apply text-primary;
+  }
+}
